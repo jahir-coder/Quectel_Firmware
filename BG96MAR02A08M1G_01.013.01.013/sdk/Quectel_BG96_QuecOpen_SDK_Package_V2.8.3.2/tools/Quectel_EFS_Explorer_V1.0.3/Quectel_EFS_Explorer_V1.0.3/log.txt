@@ -1,0 +1,2874 @@
+INFO: function: port_disconnect:103 Disconnecting from com port
+
+INFO: function: tx_data:248 Transmitting 4 bytes
+
+INFO: function: print_buffer:88 First few bytes: 0C 14 3A 7E 
+
+INFO: function: rx_data:339 Received 5 bytes
+
+INFO: function: print_buffer:88 First few bytes: 13 0C D2 7A 7E 
+
+INFO: function: tx_data:248 Transmitting 7 bytes
+
+INFO: function: print_buffer:88 First few bytes: 4B 04 0E 00 0D D3 7E 
+
+INFO: function: rx_data:339 Received 8 bytes
+
+INFO: function: print_buffer:88 First few bytes: 13 4B 04 0E 00 28 49 7E 
+
+INFO: function: tx_data:248 Transmitting 7 bytes
+
+INFO: function: print_buffer:88 First few bytes: 4B 08 02 00 0E DF 7E 
+
+INFO: function: rx_data:339 Received 8 bytes
+
+INFO: function: print_buffer:88 First few bytes: 13 4B 08 02 00 2B 45 7E 
+
+INFO: function: tx_data:248 Transmitting 8 bytes
+
+INFO: function: print_buffer:88 First few bytes: 4B 12 18 02 01 00 D2 7E 
+
+INFO: function: rx_data:339 Received 9 bytes
+
+INFO: function: print_buffer:88 First few bytes: 4B 12 18 02 01 00 AA F0 7E 
+
+INFO: function: tx_data:248 Transmitting 11 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 06 00 4B 3E 0B 00 2F 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 58 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 35 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: D5 12 2E 65 66 73 5F 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 24 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 13 00 4B 3E 0F 00 2F 2F 2E 65 66 73 5F 70 
+
+INFO: function: print_buffer:95 Last few bytes: 2F 2F 2E 65 66 73 5F 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: rx_data:339 Received 22 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 11 00 13 4B 3E 0F 00 2F 2F 2E 65 66 73 5F 
+
+INFO: function: print_buffer:95 Last few bytes: 3E 0F 00 2F 2F 2E 65 66 73 5F 70 72 69 76 61 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 52 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2F 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 80 3D D5 12 80 3D D5 12 64 61 74 61 74 78 00 7E 
+
+INFO: function: tx_data:248 Transmitting 18 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0D 00 4B 3E 0F 00 2F 2F 64 61 74 61 74 78 
+
+INFO: function: print_buffer:95 Last few bytes: 0D 00 4B 3E 0F 00 2F 2F 64 61 74 61 74 78 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 56 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 33 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 80 3D D5 12 65 66 73 5F 70 75 62 6C 69 63 00 7E 
+
+INFO: function: tx_data:248 Transmitting 22 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 11 00 4B 3E 0F 00 2F 2F 65 66 73 5F 70 75 
+
+INFO: function: print_buffer:95 Last few bytes: 0F 00 2F 2F 65 66 73 5F 70 75 62 6C 69 63 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 48 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2B 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 80 3D D5 12 80 3D D5 12 80 3D D5 12 6E 76 00 7E 
+
+INFO: function: tx_data:248 Transmitting 14 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 09 00 4B 3E 0F 00 2F 2F 6E 76 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 05 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 05 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 60 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 37 00 4B 3E 0C 00 01 00 00 00 05 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 72 64 6D 5F 63 6F 6E 66 69 67 2E 63 73 76 00 7E 
+
+INFO: function: tx_data:248 Transmitting 26 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 15 00 4B 3E 0F 00 2F 2F 72 64 6D 5F 63 6F 
+
+INFO: function: print_buffer:95 Last few bytes: 72 64 6D 5F 63 6F 6E 66 69 67 2E 63 73 76 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 80 81 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 06 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 06 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 49 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2C 00 4B 3E 0C 00 01 00 00 00 06 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 80 3D D5 12 80 3D D5 12 72 69 6C 00 7E 
+
+INFO: function: tx_data:248 Transmitting 15 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0A 00 4B 3E 0F 00 2F 2F 72 69 6C 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 07 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 07 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 50 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2D 00 4B 3E 0C 00 01 00 00 00 07 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: D5 12 80 3D D5 12 80 3D D5 12 73 61 66 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 16 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0B 00 4B 3E 0F 00 2F 2F 73 61 66 65 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 13 4B 3E 0F 00 2F 2F 73 61 66 65 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 13 4B 3E 0F 00 2F 2F 73 61 66 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 08 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 08 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 46 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 29 00 4B 3E 0C 00 01 00 00 00 08 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 11 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 06 00 4B 3E 13 00 2F 00 7E 
+
+INFO: function: rx_data:339 Received 53 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 30 00 4B 3E 13 00 00 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 2F 64 61 74 61 74 78 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 2F 64 61 74 61 74 78 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 57 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 34 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 6F 65 6D 5F 61 70 70 2E 62 69 6E 00 7E 
+
+INFO: function: tx_data:248 Transmitting 29 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 18 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 74 78 2F 6F 65 6D 5F 61 70 70 2E 62 69 6E 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 B6 81 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 62 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 39 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 6D 5F 61 70 70 5F 70 61 74 68 2E 69 6E 69 00 7E 
+
+INFO: function: tx_data:248 Transmitting 34 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 1D 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 6D 5F 61 70 70 5F 70 61 74 68 2E 69 6E 69 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 B6 81 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 53 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 30 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 80 3D D5 12 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 25 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 14 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 64 61 74 61 74 78 2F 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: rx_data:339 Received 22 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 11 00 13 4B 3E 0F 00 2F 64 61 74 61 74 78 
+
+INFO: function: print_buffer:95 Last few bytes: 3E 0F 00 2F 64 61 74 61 74 78 2F 70 72 69 76 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 46 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 29 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 00 00 00 00 7E 
+
+INFO: function: port_disconnect:103 Disconnecting from com port
+
+INFO: function: tx_data:248 Transmitting 4 bytes
+
+INFO: function: print_buffer:88 First few bytes: 0C 14 3A 7E 
+
+INFO: function: rx_data:339 Received 5 bytes
+
+INFO: function: print_buffer:88 First few bytes: 13 0C D2 7A 7E 
+
+INFO: function: tx_data:248 Transmitting 7 bytes
+
+INFO: function: print_buffer:88 First few bytes: 4B 04 0E 00 0D D3 7E 
+
+INFO: function: rx_data:339 Received 8 bytes
+
+INFO: function: print_buffer:88 First few bytes: 13 4B 04 0E 00 28 49 7E 
+
+INFO: function: tx_data:248 Transmitting 7 bytes
+
+INFO: function: print_buffer:88 First few bytes: 4B 08 02 00 0E DF 7E 
+
+INFO: function: rx_data:339 Received 8 bytes
+
+INFO: function: print_buffer:88 First few bytes: 13 4B 08 02 00 2B 45 7E 
+
+INFO: function: tx_data:248 Transmitting 8 bytes
+
+INFO: function: print_buffer:88 First few bytes: 4B 12 18 02 01 00 D2 7E 
+
+INFO: function: rx_data:339 Received 9 bytes
+
+INFO: function: print_buffer:88 First few bytes: 4B 12 18 02 01 00 AA F0 7E 
+
+INFO: function: tx_data:248 Transmitting 11 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 06 00 4B 3E 0B 00 2F 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 58 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 35 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: D5 12 2E 65 66 73 5F 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 24 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 13 00 4B 3E 0F 00 2F 2F 2E 65 66 73 5F 70 
+
+INFO: function: print_buffer:95 Last few bytes: 2F 2F 2E 65 66 73 5F 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: rx_data:339 Received 22 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 11 00 13 4B 3E 0F 00 2F 2F 2E 65 66 73 5F 
+
+INFO: function: print_buffer:95 Last few bytes: 3E 0F 00 2F 2F 2E 65 66 73 5F 70 72 69 76 61 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 52 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2F 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 80 3D D5 12 80 3D D5 12 64 61 74 61 74 78 00 7E 
+
+INFO: function: tx_data:248 Transmitting 18 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0D 00 4B 3E 0F 00 2F 2F 64 61 74 61 74 78 
+
+INFO: function: print_buffer:95 Last few bytes: 0D 00 4B 3E 0F 00 2F 2F 64 61 74 61 74 78 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 56 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 33 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 80 3D D5 12 65 66 73 5F 70 75 62 6C 69 63 00 7E 
+
+INFO: function: tx_data:248 Transmitting 22 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 11 00 4B 3E 0F 00 2F 2F 65 66 73 5F 70 75 
+
+INFO: function: print_buffer:95 Last few bytes: 0F 00 2F 2F 65 66 73 5F 70 75 62 6C 69 63 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 48 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2B 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 80 3D D5 12 80 3D D5 12 80 3D D5 12 6E 76 00 7E 
+
+INFO: function: tx_data:248 Transmitting 14 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 09 00 4B 3E 0F 00 2F 2F 6E 76 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 05 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 05 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 60 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 37 00 4B 3E 0C 00 01 00 00 00 05 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 72 64 6D 5F 63 6F 6E 66 69 67 2E 63 73 76 00 7E 
+
+INFO: function: tx_data:248 Transmitting 26 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 15 00 4B 3E 0F 00 2F 2F 72 64 6D 5F 63 6F 
+
+INFO: function: print_buffer:95 Last few bytes: 72 64 6D 5F 63 6F 6E 66 69 67 2E 63 73 76 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 80 81 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 06 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 06 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 49 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2C 00 4B 3E 0C 00 01 00 00 00 06 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 80 3D D5 12 80 3D D5 12 72 69 6C 00 7E 
+
+INFO: function: tx_data:248 Transmitting 15 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0A 00 4B 3E 0F 00 2F 2F 72 69 6C 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 07 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 07 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 50 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2D 00 4B 3E 0C 00 01 00 00 00 07 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: D5 12 80 3D D5 12 80 3D D5 12 73 61 66 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 16 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0B 00 4B 3E 0F 00 2F 2F 73 61 66 65 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 13 4B 3E 0F 00 2F 2F 73 61 66 65 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 13 4B 3E 0F 00 2F 2F 73 61 66 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 08 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 08 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 46 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 29 00 4B 3E 0C 00 01 00 00 00 08 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 11 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 06 00 4B 3E 13 00 2F 00 7E 
+
+INFO: function: rx_data:339 Received 53 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 30 00 4B 3E 13 00 00 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 2F 64 61 74 61 74 78 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 2F 64 61 74 61 74 78 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 57 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 34 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 6F 65 6D 5F 61 70 70 2E 62 69 6E 00 7E 
+
+INFO: function: tx_data:248 Transmitting 29 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 18 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 74 78 2F 6F 65 6D 5F 61 70 70 2E 62 69 6E 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 B6 81 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 62 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 39 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 6D 5F 61 70 70 5F 70 61 74 68 2E 69 6E 69 00 7E 
+
+INFO: function: tx_data:248 Transmitting 34 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 1D 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 6D 5F 61 70 70 5F 70 61 74 68 2E 69 6E 69 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 B6 81 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 53 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 30 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 80 3D D5 12 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 25 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 14 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 64 61 74 61 74 78 2F 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: rx_data:339 Received 22 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 11 00 13 4B 3E 0F 00 2F 64 61 74 61 74 78 
+
+INFO: function: print_buffer:95 Last few bytes: 3E 0F 00 2F 64 61 74 61 74 78 2F 70 72 69 76 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 46 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 29 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 2F 64 61 74 61 74 78 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 2F 64 61 74 61 74 78 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 57 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 34 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 6F 65 6D 5F 61 70 70 2E 62 69 6E 00 7E 
+
+INFO: function: tx_data:248 Transmitting 29 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 18 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 74 78 2F 6F 65 6D 5F 61 70 70 2E 62 69 6E 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 B6 81 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 62 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 39 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 6D 5F 61 70 70 5F 70 61 74 68 2E 69 6E 69 00 7E 
+
+INFO: function: tx_data:248 Transmitting 34 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 1D 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 6D 5F 61 70 70 5F 70 61 74 68 2E 69 6E 69 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 B6 81 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 53 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 30 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 80 3D D5 12 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 25 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 14 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 64 61 74 61 74 78 2F 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: rx_data:339 Received 22 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 11 00 13 4B 3E 0F 00 2F 64 61 74 61 74 78 
+
+INFO: function: print_buffer:95 Last few bytes: 3E 0F 00 2F 64 61 74 61 74 78 2F 70 72 69 76 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 46 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 29 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 09 00 00 00 2F 54 45 53 54 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 09 00 00 00 2F 54 45 53 54 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 09 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 11 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 06 00 4B 3E 0B 00 2F 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 58 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 35 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: D5 12 2E 65 66 73 5F 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 24 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 13 00 4B 3E 0F 00 2F 2F 2E 65 66 73 5F 70 
+
+INFO: function: print_buffer:95 Last few bytes: 2F 2F 2E 65 66 73 5F 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: rx_data:339 Received 22 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 11 00 13 4B 3E 0F 00 2F 2F 2E 65 66 73 5F 
+
+INFO: function: print_buffer:95 Last few bytes: 3E 0F 00 2F 2F 2E 65 66 73 5F 70 72 69 76 61 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 50 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2D 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: D5 12 80 3D D5 12 80 3D D5 12 54 45 53 54 00 7E 
+
+INFO: function: tx_data:248 Transmitting 16 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0B 00 4B 3E 0F 00 2F 2F 54 45 53 54 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 00 40 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 52 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2F 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 80 3D D5 12 80 3D D5 12 64 61 74 61 74 78 00 7E 
+
+INFO: function: tx_data:248 Transmitting 18 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0D 00 4B 3E 0F 00 2F 2F 64 61 74 61 74 78 
+
+INFO: function: print_buffer:95 Last few bytes: 0D 00 4B 3E 0F 00 2F 2F 64 61 74 61 74 78 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 56 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 33 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 80 3D D5 12 65 66 73 5F 70 75 62 6C 69 63 00 7E 
+
+INFO: function: tx_data:248 Transmitting 22 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 11 00 4B 3E 0F 00 2F 2F 65 66 73 5F 70 75 
+
+INFO: function: print_buffer:95 Last few bytes: 0F 00 2F 2F 65 66 73 5F 70 75 62 6C 69 63 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 05 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 05 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 48 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2B 00 4B 3E 0C 00 01 00 00 00 05 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 80 3D D5 12 80 3D D5 12 80 3D D5 12 6E 76 00 7E 
+
+INFO: function: tx_data:248 Transmitting 14 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 09 00 4B 3E 0F 00 2F 2F 6E 76 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 06 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 06 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 60 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 37 00 4B 3E 0C 00 01 00 00 00 06 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 72 64 6D 5F 63 6F 6E 66 69 67 2E 63 73 76 00 7E 
+
+INFO: function: tx_data:248 Transmitting 26 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 15 00 4B 3E 0F 00 2F 2F 72 64 6D 5F 63 6F 
+
+INFO: function: print_buffer:95 Last few bytes: 72 64 6D 5F 63 6F 6E 66 69 67 2E 63 73 76 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 80 81 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 07 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 07 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 49 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2C 00 4B 3E 0C 00 01 00 00 00 07 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 80 3D D5 12 80 3D D5 12 72 69 6C 00 7E 
+
+INFO: function: tx_data:248 Transmitting 15 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0A 00 4B 3E 0F 00 2F 2F 72 69 6C 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 08 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 08 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 50 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2D 00 4B 3E 0C 00 01 00 00 00 08 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: D5 12 80 3D D5 12 80 3D D5 12 73 61 66 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 16 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0B 00 4B 3E 0F 00 2F 2F 73 61 66 65 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 13 4B 3E 0F 00 2F 2F 73 61 66 65 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 13 4B 3E 0F 00 2F 2F 73 61 66 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 09 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 09 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 46 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 29 00 4B 3E 0C 00 01 00 00 00 09 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 15 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0A 00 4B 3E 0B 00 2F 54 45 53 54 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 46 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 29 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 15 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0A 00 4B 3E 0A 00 2F 54 45 53 54 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0A 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 11 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 06 00 4B 3E 0B 00 2F 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 58 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 35 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: D5 12 2E 65 66 73 5F 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 24 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 13 00 4B 3E 0F 00 2F 2F 2E 65 66 73 5F 70 
+
+INFO: function: print_buffer:95 Last few bytes: 2F 2F 2E 65 66 73 5F 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: rx_data:339 Received 22 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 11 00 13 4B 3E 0F 00 2F 2F 2E 65 66 73 5F 
+
+INFO: function: print_buffer:95 Last few bytes: 3E 0F 00 2F 2F 2E 65 66 73 5F 70 72 69 76 61 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 52 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2F 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 80 3D D5 12 80 3D D5 12 64 61 74 61 74 78 00 7E 
+
+INFO: function: tx_data:248 Transmitting 18 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0D 00 4B 3E 0F 00 2F 2F 64 61 74 61 74 78 
+
+INFO: function: print_buffer:95 Last few bytes: 0D 00 4B 3E 0F 00 2F 2F 64 61 74 61 74 78 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 56 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 33 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 80 3D D5 12 65 66 73 5F 70 75 62 6C 69 63 00 7E 
+
+INFO: function: tx_data:248 Transmitting 22 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 11 00 4B 3E 0F 00 2F 2F 65 66 73 5F 70 75 
+
+INFO: function: print_buffer:95 Last few bytes: 0F 00 2F 2F 65 66 73 5F 70 75 62 6C 69 63 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 48 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2B 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 80 3D D5 12 80 3D D5 12 80 3D D5 12 6E 76 00 7E 
+
+INFO: function: tx_data:248 Transmitting 14 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 09 00 4B 3E 0F 00 2F 2F 6E 76 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 05 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 05 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 60 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 37 00 4B 3E 0C 00 01 00 00 00 05 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 72 64 6D 5F 63 6F 6E 66 69 67 2E 63 73 76 00 7E 
+
+INFO: function: tx_data:248 Transmitting 26 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 15 00 4B 3E 0F 00 2F 2F 72 64 6D 5F 63 6F 
+
+INFO: function: print_buffer:95 Last few bytes: 72 64 6D 5F 63 6F 6E 66 69 67 2E 63 73 76 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 80 81 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 06 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 06 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 49 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2C 00 4B 3E 0C 00 01 00 00 00 06 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 80 3D D5 12 80 3D D5 12 72 69 6C 00 7E 
+
+INFO: function: tx_data:248 Transmitting 15 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0A 00 4B 3E 0F 00 2F 2F 72 69 6C 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 07 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 07 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 50 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2D 00 4B 3E 0C 00 01 00 00 00 07 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: D5 12 80 3D D5 12 80 3D D5 12 73 61 66 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 16 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0B 00 4B 3E 0F 00 2F 2F 73 61 66 65 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 13 4B 3E 0F 00 2F 2F 73 61 66 65 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 13 4B 3E 0F 00 2F 2F 73 61 66 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 08 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 08 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 46 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 29 00 4B 3E 0C 00 01 00 00 00 08 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 2F 64 61 74 61 74 78 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 2F 64 61 74 61 74 78 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 57 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 34 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 6F 65 6D 5F 61 70 70 2E 62 69 6E 00 7E 
+
+INFO: function: tx_data:248 Transmitting 29 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 18 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 74 78 2F 6F 65 6D 5F 61 70 70 2E 62 69 6E 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 B6 81 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 62 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 39 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 6D 5F 61 70 70 5F 70 61 74 68 2E 69 6E 69 00 7E 
+
+INFO: function: tx_data:248 Transmitting 34 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 1D 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 6D 5F 61 70 70 5F 70 61 74 68 2E 69 6E 69 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 B6 81 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 53 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 30 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 80 3D D5 12 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 25 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 14 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 64 61 74 61 74 78 2F 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: rx_data:339 Received 22 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 11 00 13 4B 3E 0F 00 2F 64 61 74 61 74 78 
+
+INFO: function: print_buffer:95 Last few bytes: 3E 0F 00 2F 64 61 74 61 74 78 2F 70 72 69 76 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 46 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 29 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 2F 64 61 74 61 74 78 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 2F 64 61 74 61 74 78 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 57 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 34 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 6F 65 6D 5F 61 70 70 2E 62 69 6E 00 7E 
+
+INFO: function: tx_data:248 Transmitting 29 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 18 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 74 78 2F 6F 65 6D 5F 61 70 70 2E 62 69 6E 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 B6 81 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 62 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 39 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 6D 5F 61 70 70 5F 70 61 74 68 2E 69 6E 69 00 7E 
+
+INFO: function: tx_data:248 Transmitting 34 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 1D 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 6D 5F 61 70 70 5F 70 61 74 68 2E 69 6E 69 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 B6 81 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 53 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 30 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 80 3D D5 12 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 25 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 14 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 64 61 74 61 74 78 2F 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: rx_data:339 Received 22 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 11 00 13 4B 3E 0F 00 2F 64 61 74 61 74 78 
+
+INFO: function: print_buffer:95 Last few bytes: 3E 0F 00 2F 64 61 74 61 74 78 2F 70 72 69 76 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 46 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 29 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 2F 64 61 74 61 74 78 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 2F 64 61 74 61 74 78 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 57 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 34 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 6F 65 6D 5F 61 70 70 2E 62 69 6E 00 7E 
+
+INFO: function: tx_data:248 Transmitting 29 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 18 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 74 78 2F 6F 65 6D 5F 61 70 70 2E 62 69 6E 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 B6 81 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 62 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 39 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 6D 5F 61 70 70 5F 70 61 74 68 2E 69 6E 69 00 7E 
+
+INFO: function: tx_data:248 Transmitting 34 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 1D 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 6D 5F 61 70 70 5F 70 61 74 68 2E 69 6E 69 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 B6 81 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 53 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 30 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 80 3D D5 12 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 25 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 14 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 64 61 74 61 74 78 2F 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: rx_data:339 Received 22 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 11 00 13 4B 3E 0F 00 2F 64 61 74 61 74 78 
+
+INFO: function: print_buffer:95 Last few bytes: 3E 0F 00 2F 64 61 74 61 74 78 2F 70 72 69 76 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 46 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 29 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0B 00 2F 6E 76 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 56 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 33 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 80 3D D5 12 69 74 65 6D 5F 66 69 6C 65 73 00 7E 
+
+INFO: function: tx_data:248 Transmitting 24 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 13 00 4B 3E 0F 00 2F 6E 76 2F 69 74 65 6D 
+
+INFO: function: print_buffer:95 Last few bytes: 2F 6E 76 2F 69 74 65 6D 5F 66 69 6C 65 73 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 46 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 29 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 21 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 10 00 4B 3E 0B 00 2F 65 66 73 5F 70 75 62 
+
+INFO: function: print_buffer:95 Last few bytes: 3E 0B 00 2F 65 66 73 5F 70 75 62 6C 69 63 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 54 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 31 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: D5 12 80 3D D5 12 66 73 5F 73 63 72 75 62 00 7E 
+
+INFO: function: tx_data:248 Transmitting 30 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 19 00 4B 3E 0F 00 2F 65 66 73 5F 70 75 62 
+
+INFO: function: print_buffer:95 Last few bytes: 75 62 6C 69 63 2F 66 73 5F 73 63 72 75 62 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 46 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 29 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 2F 64 61 74 61 74 78 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 2F 64 61 74 61 74 78 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 57 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 34 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 6F 65 6D 5F 61 70 70 2E 62 69 6E 00 7E 
+
+INFO: function: tx_data:248 Transmitting 29 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 18 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 74 78 2F 6F 65 6D 5F 61 70 70 2E 62 69 6E 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 B6 81 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 62 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 39 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 6D 5F 61 70 70 5F 70 61 74 68 2E 69 6E 69 00 7E 
+
+INFO: function: tx_data:248 Transmitting 34 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 1D 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 6D 5F 61 70 70 5F 70 61 74 68 2E 69 6E 69 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 B6 81 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 53 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 30 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 80 3D D5 12 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 25 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 14 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 64 61 74 61 74 78 2F 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: rx_data:339 Received 22 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 11 00 13 4B 3E 0F 00 2F 64 61 74 61 74 78 
+
+INFO: function: print_buffer:95 Last few bytes: 3E 0F 00 2F 64 61 74 61 74 78 2F 70 72 69 76 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 46 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 29 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 2F 64 61 74 61 74 78 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 2F 64 61 74 61 74 78 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 57 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 34 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 6F 65 6D 5F 61 70 70 2E 62 69 6E 00 7E 
+
+INFO: function: tx_data:248 Transmitting 29 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 18 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 74 78 2F 6F 65 6D 5F 61 70 70 2E 62 69 6E 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 B6 81 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 62 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 39 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 6D 5F 61 70 70 5F 70 61 74 68 2E 69 6E 69 00 7E 
+
+INFO: function: tx_data:248 Transmitting 34 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 1D 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 6D 5F 61 70 70 5F 70 61 74 68 2E 69 6E 69 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 B6 81 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 53 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 30 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 80 3D D5 12 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 25 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 14 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 64 61 74 61 74 78 2F 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: rx_data:339 Received 22 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 11 00 13 4B 3E 0F 00 2F 64 61 74 61 74 78 
+
+INFO: function: print_buffer:95 Last few bytes: 3E 0F 00 2F 64 61 74 61 74 78 2F 70 72 69 76 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 46 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 29 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 34 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 1D 00 4B 3E 08 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 6D 5F 61 70 70 5F 70 61 74 68 2E 69 6E 69 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 08 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 2F 64 61 74 61 74 78 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 2F 64 61 74 61 74 78 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 57 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 34 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 6F 65 6D 5F 61 70 70 2E 62 69 6E 00 7E 
+
+INFO: function: tx_data:248 Transmitting 29 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 18 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 74 78 2F 6F 65 6D 5F 61 70 70 2E 62 69 6E 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 B6 81 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 53 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 30 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 80 3D D5 12 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 25 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 14 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 64 61 74 61 74 78 2F 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: rx_data:339 Received 22 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 11 00 13 4B 3E 0F 00 2F 64 61 74 61 74 78 
+
+INFO: function: print_buffer:95 Last few bytes: 3E 0F 00 2F 64 61 74 61 74 78 2F 70 72 69 76 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 46 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 29 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 29 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 18 00 4B 3E 08 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 74 78 2F 6F 65 6D 5F 61 70 70 2E 62 69 6E 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 08 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 2F 64 61 74 61 74 78 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 2F 64 61 74 61 74 78 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 53 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 30 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 80 3D D5 12 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 25 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 14 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 64 61 74 61 74 78 2F 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: rx_data:339 Received 22 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 11 00 13 4B 3E 0F 00 2F 64 61 74 61 74 78 
+
+INFO: function: print_buffer:95 Last few bytes: 3E 0F 00 2F 64 61 74 61 74 78 2F 70 72 69 76 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 46 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 29 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 18 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0D 00 4B 3E 13 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 0D 00 4B 3E 13 00 2F 64 61 74 61 74 78 2F 00 7E 
+
+INFO: function: rx_data:339 Received 53 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 30 00 4B 3E 13 00 00 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 43 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 26 00 4B 3E 02 00 41 02 00 00 B6 01 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 6C 64 50 72 6F 64 75 63 74 73 2E 74 78 74 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 02 00 00 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 02 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 241 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 EC 00 4B 3E 05 00 00 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 64 2F 6D 63 66 67 5F 73 77 2E 6D 62 6E 0D 0A 7E 
+
+INFO: function: rx_data:339 Received 25 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 14 00 4B 3E 05 00 00 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 00 00 00 E0 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 30 00 01 00 2F 64 61 74 61 74 
+
+INFO: function: print_buffer:95 Last few bytes: 6C 64 50 72 6F 64 75 63 74 73 2E 74 78 74 00 7E 
+
+INFO: function: rx_data:339 Received 19 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0E 00 4B 3E 30 00 01 00 00 00 00 00 32 01 
+
+INFO: function: print_buffer:95 Last few bytes: 00 4B 3E 30 00 01 00 00 00 00 00 32 01 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 03 00 00 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 03 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 2F 64 61 74 61 74 78 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 2F 64 61 74 61 74 78 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 63 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 3A 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 6C 64 50 72 6F 64 75 63 74 73 2E 74 78 74 00 7E 
+
+INFO: function: tx_data:248 Transmitting 35 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 1E 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 6C 64 50 72 6F 64 75 63 74 73 2E 74 78 74 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 B6 81 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 53 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 30 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 80 3D D5 12 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 25 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 14 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 64 61 74 61 74 78 2F 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: rx_data:339 Received 22 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 11 00 13 4B 3E 0F 00 2F 64 61 74 61 74 78 
+
+INFO: function: print_buffer:95 Last few bytes: 3E 0F 00 2F 64 61 74 61 74 78 2F 70 72 69 76 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 46 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 29 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 35 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 1E 00 4B 3E 08 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 6C 64 50 72 6F 64 75 63 74 73 2E 74 78 74 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 08 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 2F 64 61 74 61 74 78 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 2F 64 61 74 61 74 78 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 53 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 30 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 80 3D D5 12 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 25 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 14 00 4B 3E 0F 00 2F 64 61 74 61 74 78 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 64 61 74 61 74 78 2F 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: rx_data:339 Received 22 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 11 00 13 4B 3E 0F 00 2F 64 61 74 61 74 78 
+
+INFO: function: print_buffer:95 Last few bytes: 3E 0F 00 2F 64 61 74 61 74 78 2F 70 72 69 76 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 46 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 29 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 00 00 00 00 7E 
+
+INFO: function: port_disconnect:103 Disconnecting from com port
+
+ERROR: function: port_connect:144 Failed to open com port handle
+
+INFO: function: tx_data:248 Transmitting 4 bytes
+
+INFO: function: print_buffer:88 First few bytes: 0C 14 3A 7E 
+
+INFO: function: rx_data:339 Received 5 bytes
+
+INFO: function: print_buffer:88 First few bytes: 13 0C D2 7A 7E 
+
+INFO: function: tx_data:248 Transmitting 7 bytes
+
+INFO: function: print_buffer:88 First few bytes: 4B 04 0E 00 0D D3 7E 
+
+INFO: function: rx_data:339 Received 8 bytes
+
+INFO: function: print_buffer:88 First few bytes: 13 4B 04 0E 00 28 49 7E 
+
+INFO: function: tx_data:248 Transmitting 7 bytes
+
+INFO: function: print_buffer:88 First few bytes: 4B 08 02 00 0E DF 7E 
+
+INFO: function: rx_data:339 Received 8 bytes
+
+INFO: function: print_buffer:88 First few bytes: 4B 08 02 00 00 D9 19 7E 
+
+INFO: function: tx_data:248 Transmitting 8 bytes
+
+INFO: function: print_buffer:88 First few bytes: 4B 12 18 02 01 00 D2 7E 
+
+INFO: function: rx_data:339 Received 9 bytes
+
+INFO: function: print_buffer:88 First few bytes: 4B 12 18 02 01 00 AA F0 7E 
+
+INFO: function: tx_data:248 Transmitting 11 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 06 00 4B 3E 0B 00 2F 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 58 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 35 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: D5 12 2E 65 66 73 5F 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 24 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 13 00 4B 3E 0F 00 2F 2F 2E 65 66 73 5F 70 
+
+INFO: function: print_buffer:95 Last few bytes: 2F 2F 2E 65 66 73 5F 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: rx_data:339 Received 22 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 11 00 13 4B 3E 0F 00 2F 2F 2E 65 66 73 5F 
+
+INFO: function: print_buffer:95 Last few bytes: 3E 0F 00 2F 2F 2E 65 66 73 5F 70 72 69 76 61 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 52 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2F 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 80 3D D5 12 80 3D D5 12 64 61 74 61 74 78 00 7E 
+
+INFO: function: tx_data:248 Transmitting 18 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0D 00 4B 3E 0F 00 2F 2F 64 61 74 61 74 78 
+
+INFO: function: print_buffer:95 Last few bytes: 0D 00 4B 3E 0F 00 2F 2F 64 61 74 61 74 78 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 56 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 33 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 80 3D D5 12 65 66 73 5F 70 75 62 6C 69 63 00 7E 
+
+INFO: function: tx_data:248 Transmitting 22 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 11 00 4B 3E 0F 00 2F 2F 65 66 73 5F 70 75 
+
+INFO: function: print_buffer:95 Last few bytes: 0F 00 2F 2F 65 66 73 5F 70 75 62 6C 69 63 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 48 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2B 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 80 3D D5 12 80 3D D5 12 80 3D D5 12 6E 76 00 7E 
+
+INFO: function: tx_data:248 Transmitting 14 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 09 00 4B 3E 0F 00 2F 2F 6E 76 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 05 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 05 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 60 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 37 00 4B 3E 0C 00 01 00 00 00 05 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 72 64 6D 5F 63 6F 6E 66 69 67 2E 63 73 76 00 7E 
+
+INFO: function: tx_data:248 Transmitting 26 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 15 00 4B 3E 0F 00 2F 2F 72 64 6D 5F 63 6F 
+
+INFO: function: print_buffer:95 Last few bytes: 72 64 6D 5F 63 6F 6E 66 69 67 2E 63 73 76 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 80 81 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 06 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 06 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 49 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2C 00 4B 3E 0C 00 01 00 00 00 06 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 80 3D D5 12 80 3D D5 12 72 69 6C 00 7E 
+
+INFO: function: tx_data:248 Transmitting 15 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0A 00 4B 3E 0F 00 2F 2F 72 69 6C 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 07 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 07 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 50 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2D 00 4B 3E 0C 00 01 00 00 00 07 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: D5 12 80 3D D5 12 80 3D D5 12 73 61 66 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 16 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0B 00 4B 3E 0F 00 2F 2F 73 61 66 65 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 13 4B 3E 0F 00 2F 2F 73 61 66 65 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 13 4B 3E 0F 00 2F 2F 73 61 66 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 08 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 08 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 46 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 29 00 4B 3E 0C 00 01 00 00 00 08 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 11 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 06 00 4B 3E 13 00 2F 00 7E 
+
+INFO: function: rx_data:339 Received 53 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 30 00 4B 3E 13 00 00 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 09 00 00 00 2F 54 45 53 54 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 09 00 00 00 2F 54 45 53 54 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 09 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 11 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 06 00 4B 3E 0B 00 2F 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 58 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 35 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: D5 12 2E 65 66 73 5F 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 24 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 13 00 4B 3E 0F 00 2F 2F 2E 65 66 73 5F 70 
+
+INFO: function: print_buffer:95 Last few bytes: 2F 2F 2E 65 66 73 5F 70 72 69 76 61 74 65 00 7E 
+
+INFO: function: rx_data:339 Received 22 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 11 00 13 4B 3E 0F 00 2F 2F 2E 65 66 73 5F 
+
+INFO: function: print_buffer:95 Last few bytes: 3E 0F 00 2F 2F 2E 65 66 73 5F 70 72 69 76 61 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 50 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2D 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: D5 12 80 3D D5 12 80 3D D5 12 54 45 53 54 00 7E 
+
+INFO: function: tx_data:248 Transmitting 16 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0B 00 4B 3E 0F 00 2F 2F 54 45 53 54 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 00 40 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 52 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2F 00 4B 3E 0C 00 01 00 00 00 03 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 80 3D D5 12 80 3D D5 12 64 61 74 61 74 78 00 7E 
+
+INFO: function: tx_data:248 Transmitting 18 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0D 00 4B 3E 0F 00 2F 2F 64 61 74 61 74 78 
+
+INFO: function: print_buffer:95 Last few bytes: 0D 00 4B 3E 0F 00 2F 2F 64 61 74 61 74 78 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 56 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 33 00 4B 3E 0C 00 01 00 00 00 04 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 80 3D D5 12 65 66 73 5F 70 75 62 6C 69 63 00 7E 
+
+INFO: function: tx_data:248 Transmitting 22 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 11 00 4B 3E 0F 00 2F 2F 65 66 73 5F 70 75 
+
+INFO: function: print_buffer:95 Last few bytes: 0F 00 2F 2F 65 66 73 5F 70 75 62 6C 69 63 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 05 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 05 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 48 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2B 00 4B 3E 0C 00 01 00 00 00 05 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 80 3D D5 12 80 3D D5 12 80 3D D5 12 6E 76 00 7E 
+
+INFO: function: tx_data:248 Transmitting 14 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 09 00 4B 3E 0F 00 2F 2F 6E 76 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 06 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 06 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 60 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 37 00 4B 3E 0C 00 01 00 00 00 06 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 72 64 6D 5F 63 6F 6E 66 69 67 2E 63 73 76 00 7E 
+
+INFO: function: tx_data:248 Transmitting 26 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 15 00 4B 3E 0F 00 2F 2F 72 64 6D 5F 63 6F 
+
+INFO: function: print_buffer:95 Last few bytes: 72 64 6D 5F 63 6F 6E 66 69 67 2E 63 73 76 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 80 81 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 07 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 07 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 49 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2C 00 4B 3E 0C 00 01 00 00 00 07 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 3D D5 12 80 3D D5 12 80 3D D5 12 72 69 6C 00 7E 
+
+INFO: function: tx_data:248 Transmitting 15 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0A 00 4B 3E 0F 00 2F 2F 72 69 6C 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 FF 41 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 08 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 08 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 50 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 2D 00 4B 3E 0C 00 01 00 00 00 08 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: D5 12 80 3D D5 12 80 3D D5 12 73 61 66 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 16 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0B 00 4B 3E 0F 00 2F 2F 73 61 66 65 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 13 4B 3E 0F 00 2F 2F 73 61 66 65 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 13 4B 3E 0F 00 2F 2F 73 61 66 65 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 09 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 09 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 46 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 29 00 4B 3E 0C 00 01 00 00 00 09 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 15 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0A 00 4B 3E 0B 00 2F 54 45 53 54 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 46 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 29 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 16 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0B 00 4B 3E 13 00 2F 54 45 53 54 2F 00 7E 
+
+INFO: function: rx_data:339 Received 53 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 30 00 4B 3E 13 00 00 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 14 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 41 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 24 00 4B 3E 02 00 41 02 00 00 B6 01 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 63 74 65 6C 5F 6D 32 6D 5F 61 70 69 2E 63 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 02 00 00 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 02 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 1041 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 04 4B 3E 05 00 00 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: E0 66 78 6B 94 66 B4 D0 EF CD 14 BF F7 BF BE 7E 
+
+INFO: function: rx_data:339 Received 25 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 14 00 4B 3E 05 00 00 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 00 00 00 00 04 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 1041 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 04 4B 3E 05 00 00 00 00 00 00 04 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: E6 6D 25 15 EA 6F D8 AA C6 D3 08 A2 A3 A8 E1 7E 
+
+INFO: function: rx_data:339 Received 25 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 14 00 4B 3E 05 00 00 00 00 00 00 04 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 04 00 00 00 04 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 1041 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 04 4B 3E 05 00 00 00 00 00 00 08 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: A9 67 37 15 C1 72 C9 BF 88 8C 37 F9 9A 92 99 7E 
+
+INFO: function: rx_data:339 Received 25 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 14 00 4B 3E 05 00 00 00 00 00 00 08 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 08 00 00 00 04 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 1041 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 04 4B 3E 05 00 00 00 00 00 00 0C 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: A9 27 22 44 B2 3D D8 AE 80 D3 1E 94 B4 A0 BF 7E 
+
+INFO: function: rx_data:339 Received 25 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 14 00 4B 3E 05 00 00 00 00 00 00 0C 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 0C 00 00 00 04 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 533 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 10 02 4B 3E 05 00 00 00 00 00 00 10 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 93 17 B4 D0 C9 8E 5A 8E 98 8B FB A3 79 F5 21 7E 
+
+INFO: function: rx_data:339 Received 25 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 14 00 4B 3E 05 00 00 00 00 00 00 10 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 10 00 00 04 02 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 35 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 1E 00 4B 3E 30 00 01 00 2F 54 45 53 54 2F 
+
+INFO: function: print_buffer:95 Last few bytes: 63 74 65 6C 5F 6D 32 6D 5F 61 70 69 2E 63 00 7E 
+
+INFO: function: rx_data:339 Received 19 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0E 00 4B 3E 30 00 01 00 00 00 00 00 32 01 
+
+INFO: function: print_buffer:95 Last few bytes: 00 4B 3E 30 00 01 00 00 00 00 00 32 01 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 03 00 00 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 03 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 15 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0A 00 4B 3E 0B 00 2F 54 45 53 54 00 7E 
+
+INFO: function: rx_data:339 Received 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0B 00 01 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 63 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 3A 00 4B 3E 0C 00 01 00 00 00 01 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 63 74 65 6C 5F 6D 32 6D 5F 61 70 69 2E 63 00 7E 
+
+INFO: function: tx_data:248 Transmitting 33 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 1C 00 4B 3E 0F 00 2F 54 45 53 54 2F 71 75 
+
+INFO: function: print_buffer:95 Last few bytes: 63 74 65 6C 5F 6D 32 6D 5F 61 70 69 2E 63 00 7E 
+
+INFO: function: rx_data:339 Received 37 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 20 00 4B 3E 0F 00 00 00 00 00 B6 81 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 80 3D D5 12 80 3D D5 12 80 3D D5 12 7E 
+
+INFO: function: tx_data:248 Transmitting 17 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 01 0C 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 46 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 29 00 4B 3E 0C 00 01 00 00 00 02 00 00 00 
+
+INFO: function: print_buffer:95 Last few bytes: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7E 
+
+INFO: function: tx_data:248 Transmitting 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 01 00 00 00 7E 
+
+INFO: function: rx_data:339 Received 13 bytes
+
+INFO: function: print_buffer:88 First few bytes: 7E 01 08 00 4B 3E 0D 00 00 00 00 00 7E 
+
